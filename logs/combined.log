@@ -1,0 +1,11 @@
+{"level":"info","message":"Mongo DB Connected: localhost","timestamp":"2026-04-13 13:12:57"}
+{"level":"info","message":"Server running in development mode on port 5000","timestamp":"2026-04-13 13:12:57"}
+{"level":"info","message":"Health check: http://localhost:5000/health","timestamp":"2026-04-13 13:12:57"}
+{"level":"info","message":"API base URL: http://localhost:5000/api/v1","timestamp":"2026-04-13 13:12:57"}
+{"level":"error","message":"500 - Cannot set property query of #<IncomingMessage> which has only a getter - /health - ::1","timestamp":"2026-04-13 13:13:59"}
+{"level":"error","message":"500 - Cannot set property query of #<IncomingMessage> which has only a getter - /favicon.ico - ::1","timestamp":"2026-04-13 13:13:59"}
+{"level":"info","message":"Mongo DB Connected: localhost","timestamp":"2026-04-13 13:17:05"}
+{"level":"info","message":"Server running in development mode on port 5000","timestamp":"2026-04-13 13:17:05"}
+{"level":"info","message":"Health check: http://localhost:5000/health","timestamp":"2026-04-13 13:17:05"}
+{"level":"info","message":"API base URL: http://localhost:5000/api/v1","timestamp":"2026-04-13 13:17:05"}
+{"level":"error","message":"404 - Route /favicon.ico not found - /favicon.ico - ::1","timestamp":"2026-04-13 13:17:09"}

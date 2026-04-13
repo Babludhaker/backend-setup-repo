@@ -1,0 +1,3 @@
+{"level":"error","message":"500 - Cannot set property query of #<IncomingMessage> which has only a getter - /health - ::1","timestamp":"2026-04-13 13:13:59"}
+{"level":"error","message":"500 - Cannot set property query of #<IncomingMessage> which has only a getter - /favicon.ico - ::1","timestamp":"2026-04-13 13:13:59"}
+{"level":"error","message":"404 - Route /favicon.ico not found - /favicon.ico - ::1","timestamp":"2026-04-13 13:17:09"}
